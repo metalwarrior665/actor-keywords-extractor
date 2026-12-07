@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Keywords Extractor output",
+    "description": "The Actor crawls the start URLs (and links matched by `linkSelector` and `pseudoUrls`) and counts how many times each of the given `keywords` appears in the visible text of each page. It pushes one dataset item per page to the default dataset.",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Keyword counts per page",
+            "description": "One item per crawled page. Fields: `url` (URL of the page as requested), `depth` (number of link hops from a start URL; start URLs have depth 0), `result` (object mapping each keyword to the number of whole-word matches in the page's text nodes, including script contents only when `scanScripts` is true; keywords with zero matches are left out, so `result` can be an empty object).",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "actorSpecification": 1,
+    "name": "keywords-extractor",
+    "title": "Keywords Extractor",
+    "version": "0.0",
+    "input": "../INPUT_SCHEMA.json",
+    "dockerfile": "../Dockerfile",
+    "output": "./output_schema.json"
+}
